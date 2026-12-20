@@ -26,7 +26,7 @@ export const site = {
     { label: 'GitHub', handle: 'JrNovaEX', url: 'https://github.com/JrNovaEX/' },
     { label: 'X', handle: '@SrNovaEX', url: 'https://x.com/SrNovaEX' },
     { label: 'Reddit', handle: 'u/JrNovaEX', url: 'https://www.reddit.com/u/JrNovaEX/' },
-    { label: 'Website', handle: 'jrnovaex.vercel.app', url: 'https://jrnovaex.vercel.app' }
+    { label: 'Website', handle: 'jrnovaex.dev', url: 'https://jrnovaex.dev' }
   ],
   spotify: { id: '1DX4GKU5IWQLcbuxspf0YJ', title: 'On Repeat', note: 'The soundtrack to everything.' }
 }
