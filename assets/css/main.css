@@ -169,6 +169,7 @@ body {
     content: "";
     position: absolute;
     inset: 0;
+    z-index: 2;
     pointer-events: none;
     opacity: 0;
     transition: opacity .3s;
@@ -177,6 +178,32 @@ body {
 
 .tile>* {
     position: relative
+}
+
+.tile > :not(.tile-icon):not(.disc) {
+    z-index: 3
+}
+
+.tile > .tile-icon {
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    z-index: 1;
+    width: min(46%, 220px);
+    aspect-ratio: 1;
+    pointer-events: none;
+    user-select: none;
+    opacity: .26;
+    filter: saturate(.75);
+    transform: rotate(14deg);
+    transition: opacity .35s, transform .5s cubic-bezier(.16, 1, .3, 1)
+}
+
+@media(hover:hover) {
+    a.tile:hover > .tile-icon {
+        opacity: .38;
+        transform: rotate(16deg) scale(1.04)
+    }
 }
 
 a.tile:focus-visible {
@@ -345,6 +372,18 @@ a.tile:focus-visible {
     background: linear-gradient(150deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02) 62%), #0c0c0e
 }
 
+.face.back > :not(.face-icon) {
+    position: relative;
+    z-index: 1
+}
+
+@media(max-width:640px) {
+    .tile > .tile-icon {
+        top: -18px;
+        right: -18px
+    }
+}
+
 .todo-list {
     display: flex;
     flex-direction: column;
@@ -456,16 +495,19 @@ a.tile:focus-visible {
     border-radius: 50%;
     animation: spin 24s linear infinite;
     pointer-events: none;
-    background: conic-gradient(from 0deg, rgba(255, 255, 255, .16), transparent 18%, rgba(255, 255, 255, .18) 50%, transparent 68%, rgba(255, 255, 255, .16)), repeating-radial-gradient(circle, #0b0b0c 0 2px, #19191b 2px 4px);
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08), 0 20px 50px -20px rgba(0, 0, 0, .8)
+    background:
+        conic-gradient(from 0deg, rgba(255, 255, 255, .22), transparent 14%, rgba(255, 255, 255, .14) 32%, transparent 48%, rgba(255, 255, 255, .2) 64%, transparent 82%, rgba(255, 255, 255, .22)),
+        repeating-radial-gradient(circle, rgba(6, 6, 7, .38) 0 1px, rgba(6, 6, 7, 0) 1px 4px),
+        url("/images/lana-del-rey.webp") center / cover no-repeat;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16), inset 0 0 55px rgba(0, 0, 0, .55), 0 20px 50px -20px rgba(0, 0, 0, .85)
 }
 
 .disc::after {
     content: "";
     position: absolute;
-    inset: 34%;
+    inset: 0;
     border-radius: 50%;
-    background: radial-gradient(circle, #060607 0 6%, transparent 7%), radial-gradient(circle at 30% 30%, #fff, #b9b9bf 60%, #6f6f76)
+    background: radial-gradient(circle closest-side, #060607 0 2.4%, rgba(255, 255, 255, .35) 3%, transparent 3.7%)
 }
 
 @keyframes spin {

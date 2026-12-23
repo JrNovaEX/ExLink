@@ -20,12 +20,12 @@ export const site = {
     violet: '#8b5cf6'
   } as Record<string, string>,
   links: [
-    { label: 'Telegram', handle: '@jrnovaexbot', desc: 'Chat with me on Telegram', url: 'https://t.me/jrnovaexbot' },
-    { label: 'TikTok', handle: '@srnovaex', url: 'https://www.tiktok.com/@srnovaex' },
-    { label: 'dev-null', handle: '@JrNovaEX', url: 'https://dev-null.sh/@JrNovaEX' },
-    { label: 'GitHub', handle: 'JrNovaEX', url: 'https://github.com/JrNovaEX/' },
-    { label: 'X', handle: '@SrNovaEX', url: 'https://x.com/SrNovaEX' },
-    { label: 'Reddit', handle: 'u/JrNovaEX', url: 'https://www.reddit.com/u/JrNovaEX/' },
+    { label: 'Telegram', handle: '@jrnovaexbot', desc: 'Chat with me on Telegram', url: 'https://t.me/jrnovaexbot', icon: '/icons/telegram.png' },
+    { label: 'TikTok', handle: '@srnovaex', url: 'https://www.tiktok.com/@srnovaex', icon: '/icons/tiktok.png' },
+    { label: 'dev-null', handle: '@JrNovaEX', url: 'https://dev-null.sh/@JrNovaEX', icon: '/icons/dev-null.png' },
+    { label: 'GitHub', handle: 'JrNovaEX', url: 'https://github.com/JrNovaEX/', icon: '/icons/github.png' },
+    { label: 'X', handle: '@SrNovaEX', url: 'https://x.com/SrNovaEX', icon: '/icons/x.png' },
+    { label: 'Reddit', handle: 'u/JrNovaEX', url: 'https://www.reddit.com/u/JrNovaEX/', icon: '/icons/reddit.png' },
     { label: 'Website', handle: 'jrnovaex.dev', url: 'https://jrnovaex.dev' }
   ],
   spotify: { id: '1DX4GKU5IWQLcbuxspf0YJ', title: 'On Repeat', note: 'The soundtrack to everything.' }

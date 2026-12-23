@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { site } from '~/config/site'
+import { site } from '~/config/site';
 
 type Info = {
   status?: { key: string; label: string; color: string }
@@ -54,13 +54,14 @@ onMounted(() => {
         <div class="bento">
           <!-- intro -->
           <section class="tile col-span-2 row-span-2 lg:col-span-5" style="--d:.05s">
+            <img class="tile-icon" src="/icons/nova.png" alt="" aria-hidden="true" draggable="true">
             <div class="flex items-start justify-between">
               <svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 27V5l11 11L27 5v22L16 16 5 27Z" /></svg>
               <span class="text-right text-[12px] leading-snug tracking-wide"><span class="lbl block">{{ day }}</span>{{ time }}</span>
             </div>
             <div>
               <h1 class="big text-[clamp(22px,2.4vw,34px)] leading-[1.15]">Hello: I'm {{ fullName }}</h1>
-              <div class="lbl mt-4 max-w-sm space-y-1.5 uppercase leading-relaxed">
+              <div class="lbl mt-4 max-w-[19rem] space-y-1.5 uppercase leading-relaxed">
                 <p v-for="line in site.bio" :key="line">{{ line }}</p>
               </div>
             </div>
